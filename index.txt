@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arshdeep Singh Chahal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Arshdeep Singh Chahal</h1>
+  <p>Welcome to my page.</p>
+  <a href="arshdeep_singh_chahal_portfolio_with_photo.pdf" class="btn">View My Portfolio</a>
+</body>
+</html>
